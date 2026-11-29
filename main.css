@@ -61,3 +61,16 @@
 @media(max-width:1050px){.site-nav.home-navigation{height:auto;min-height:84px;flex-wrap:wrap;gap:8px 24px;padding-block:16px}.home-navigation nav{order:3;flex:1 0 100%;display:flex;flex-wrap:wrap;justify-content:center;gap:4px 24px;padding-top:8px}.home-navigation>.button{margin-left:auto}.specialty-card{padding:25px}.specialties-section .section-heading{gap:32px}.ai-facts-callout{gap:30px}}
 @media(max-width:800px){.site-nav.home-navigation nav{display:flex;font-size:.875rem}.specialties-section .section-heading{align-items:flex-start}.specialty-grid{grid-template-columns:1fr}.specialty-card h3{font-size:2rem}.specialty-card p{max-width:620px}.specialty-actions,.ai-facts-callout{align-items:flex-start;flex-direction:column}.specialties-section{padding-block:36px 58px}.specialty-actions .button{width:auto}.footer-top>div{gap:14px 24px}.ai-facts-callout{padding-block:52px}}
 @media(max-width:480px){.home-navigation nav{justify-content:flex-start;gap:2px 20px}.specialties-section>.eyebrow{font-size:.875rem}.specialty-card{padding:24px}.specialty-actions .button,.ai-facts-callout .button{width:100%}.specialty-announcement{padding:12px 15px}.home-navigation nav a{padding-block:9px}.final-section .button{max-width:100%;font-size:.875rem}}
+
+/* Official organization logos beside the existing recognition details. */
+.recognition{padding-block:24px;gap:30px}
+.recognition .award{gap:20px;min-width:0;align-items:center}
+.recognition .award+.award{padding-left:30px}
+.award-logo-frame{display:block;flex:0 0 128px;width:128px;height:128px}
+.award-logo-frame-aha{background:#fff}
+.award-logo-frame .award-logo{display:block;width:100%;height:100%;object-fit:contain}
+.recognition .award strong{display:block;font-size:.9375rem;line-height:1.4;color:#e5edf5}
+.recognition .award small{font-size:.875rem;line-height:1.55;margin-top:6px;max-width:310px;color:#a8b8cb}
+@media(max-width:1150px){.recognition{gap:24px;padding-inline:28px}.recognition .award{gap:16px;flex:1}.recognition .award+.award{padding-left:24px}.award-logo-frame{flex-basis:112px;width:112px;height:112px}}
+@media(max-width:800px){.recognition{gap:20px;padding:20px 22px}.recognition .award{gap:14px}.recognition .award+.award{padding-left:20px}.award-logo-frame{flex-basis:100px;width:100px;height:100px}.recognition .award strong{font-size:.875rem}.recognition .award small{font-size:.875rem}}
+@media(max-width:620px){.recognition{flex-direction:column;align-items:stretch;gap:18px;padding:22px 20px}.recognition .award{gap:18px}.recognition .award+.award{padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:18px}.recognition .award small{max-width:none}.award-logo-frame{flex-basis:104px;width:104px;height:104px}}
