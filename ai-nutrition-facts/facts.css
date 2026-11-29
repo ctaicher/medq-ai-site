@@ -1,0 +1,54 @@
+/* MedQ AI Nutrition Facts — scoped page styles */
+.facts-page{color-scheme:dark}
+.facts-page .eyebrow{font-size:.875rem;letter-spacing:.08em}
+.facts-page .facts-nav nav{font-size:.9375rem}
+.facts-page .facts-nav [aria-current="page"]{color:var(--cyan);text-decoration:underline;text-underline-offset:.4em}
+.facts-main{width:min(1200px,calc(100% - 80px));margin-inline:auto;overflow:visible}
+.facts-intro{max-width:980px;padding:48px 0 30px}
+.facts-intro h1{font-size:clamp(2.8rem,5vw,4.5rem);letter-spacing:-.065em;line-height:1.04;margin:18px 0 20px}
+.facts-lead{font-size:clamp(1.4rem,2.5vw,1.85rem);line-height:1.3;letter-spacing:-.035em;margin-bottom:16px}
+.facts-intro-copy{max-width:630px;font-size:1.125rem;color:#adbad0;line-height:1.65}
+.facts-updated{font-size:.875rem;color:#9caac0;margin-top:25px}
+.facts-specialties{display:flex;justify-content:space-between;align-items:center;gap:28px;padding:24px 28px;border-block:1px solid #76e0ef40;background:#0c1825;margin:0 0 56px}
+.facts-specialties strong{font-size:1.25rem;font-weight:600;letter-spacing:-.035em}
+.facts-specialties p{color:#a8bdd0;font-size:1rem;margin-top:4px}
+.facts-specialties ul{list-style:none;margin:0;padding:0;display:flex;flex-wrap:wrap;gap:8px}
+.facts-specialties li{font-size:.875rem;color:#c4edf3;background:#153040;border:1px solid #76e0ef30;border-radius:6px;padding:7px 11px}
+.facts-layout{display:grid;grid-template-columns:minmax(190px,255px) minmax(0,1fr);gap:48px;align-items:start}
+.facts-guide{position:sticky;top:28px}
+.facts-guide nav{display:flex;flex-direction:column;gap:2px;margin:17px 0 26px}
+.facts-guide nav a{font-size:1rem;line-height:1.45;padding:10px 0;color:#d9e4ef}
+.facts-guide nav a:hover{color:var(--cyan);text-decoration:underline;text-underline-offset:4px}
+.facts-guide>p:not(.eyebrow){font-size:.9375rem;color:#a4b3c7;line-height:1.75;padding-top:24px;border-top:1px solid var(--line)}
+.facts-guide-link{display:inline-block;margin-top:22px;font-size:.9375rem;color:var(--cyan);text-decoration:underline;text-underline-offset:4px}
+.facts-label{color-scheme:light;background:#fff;color:#111820;border:2px solid #0c1722;padding:28px 30px 24px;box-shadow:0 16px 60px #0005}
+.facts-label a{color:#134f72;text-decoration:underline;text-underline-offset:3px;text-decoration-thickness:1px;overflow-wrap:anywhere}
+.facts-label a:hover{color:#000}
+.facts-label a:focus-visible{outline-color:#145b7d;outline-offset:3px}
+.facts-label-heading{padding-bottom:16px;border-bottom:11px solid #111820}
+.facts-label-kicker{font-family:var(--mono);font-size:.875rem;line-height:1.6;letter-spacing:.015em;font-weight:500;margin-bottom:10px}
+.facts-label-heading h2{font-size:clamp(2.1rem,3.7vw,3.5rem);font-weight:700;line-height:1;letter-spacing:-.065em;margin:0 0 12px}
+.facts-label-heading>p:last-child{font-size:1rem;color:#41505c;line-height:1.5}
+.facts-table{width:100%;border-collapse:collapse;table-layout:fixed;scroll-margin-top:24px;font-size:1rem;line-height:1.6}
+.facts-table caption{text-align:left;font-size:1.125rem;font-weight:700;line-height:1.3;letter-spacing:-.02em;padding:16px 0 13px;border-bottom:4px solid #111820}
+.facts-table+.facts-table{border-top:9px solid #111820;margin-top:4px}
+.facts-table th,.facts-table td{text-align:left;vertical-align:top;border-bottom:1px solid #a7afb5;padding:15px 0;overflow-wrap:break-word}
+.facts-table th{width:33%;font-weight:700;padding-right:22px;line-height:1.45}
+.facts-table td{color:#2b3742}
+.facts-table tr:last-child th,.facts-table tr:last-child td{border-bottom:0}
+.facts-label-note{border-top:9px solid #111820;margin-top:4px;padding-top:18px;font-size:.9375rem;line-height:1.65;color:#394752}
+.facts-details{padding:74px 0 84px;scroll-margin-top:30px}
+.facts-details-heading h2{font-size:clamp(2rem,4vw,3rem);line-height:1.1;margin:12px 0 27px}
+.facts-detail-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:20px}
+.facts-detail-grid article{padding:23px 24px 25px;border:1px solid var(--line);background:#0b1220;border-radius:10px}
+.facts-detail-grid h3{font-size:1.25rem;font-weight:500;letter-spacing:-.035em;line-height:1.3;margin-bottom:11px}
+.facts-detail-grid a{text-decoration:underline;text-underline-offset:4px;text-decoration-color:#578195}
+.facts-detail-grid a:hover{color:var(--cyan)}
+.facts-detail-grid p{font-size:1rem;line-height:1.65;color:#a3b5ca}
+.facts-footer .footer-top>div{flex-wrap:wrap;font-size:.9375rem;gap:14px 24px}
+.facts-footer .footer-bottom p{font-size:.875rem;max-width:550px}
+.facts-footer .footer-bottom>a{font-size:.9375rem;color:#b5dce8;text-decoration:underline;text-underline-offset:4px}
+@media(max-width:1050px){.facts-layout{grid-template-columns:200px minmax(0,1fr);gap:28px}.facts-specialties{align-items:flex-start}.facts-specialties ul{max-width:270px}.facts-label{padding:24px}.facts-table th{width:34%;padding-right:18px}.facts-nav{gap:18px}.facts-page .facts-nav nav{gap:20px}}
+@media(max-width:800px){.facts-main{width:calc(100% - 44px)}.facts-page .facts-nav{height:auto;min-height:78px;flex-wrap:wrap;padding-top:18px;padding-bottom:14px;gap:12px 18px}.facts-page .facts-nav nav{display:flex;order:3;width:100%;justify-content:center;flex-wrap:wrap;gap:6px 24px;border-top:1px solid var(--line);padding-top:12px}.facts-nav nav a{padding:4px 0}.facts-intro{padding-top:48px}.facts-specialties{display:block;margin-bottom:35px}.facts-specialties ul{max-width:none;margin-top:20px}.facts-layout{grid-template-columns:1fr;gap:26px}.facts-guide{position:static}.facts-guide nav{flex-direction:row;flex-wrap:wrap;gap:5px 22px;margin:8px 0 16px}.facts-guide>p:not(.eyebrow){padding-top:16px}.facts-guide-link{margin-top:12px}.facts-label{padding:26px}.facts-label-heading h2{font-size:3rem}.facts-table th{width:30%;padding-right:24px}.facts-details{padding:52px 0 60px}.facts-detail-grid{grid-template-columns:1fr;gap:12px}.facts-detail-grid article{padding:22px}.facts-footer .footer-bottom{align-items:flex-start}}
+@media(max-width:480px){.facts-main{width:calc(100% - 32px)}.facts-page .facts-nav{padding-inline:16px}.facts-page .facts-nav nav{font-size:.875rem;gap:6px 18px}.facts-page .facts-nav .button-small{padding:10px 13px}.facts-intro{padding:36px 0 28px}.facts-intro h1{font-size:3.6rem;margin-top:18px}.facts-intro-copy{font-size:1rem}.facts-specialties{padding:20px}.facts-specialties li{font-size:.875rem}.facts-guide nav{gap:3px 20px}.facts-guide nav a{font-size:.9375rem}.facts-label{padding:18px 16px}.facts-label-heading h2{font-size:2.6rem}.facts-label-kicker{font-size:.875rem}.facts-table th{width:33%;padding-right:14px;font-size:.9375rem}.facts-table td{font-size:1rem;line-height:1.6}.facts-table th,.facts-table td{padding-block:14px}.facts-table caption{font-size:1.0625rem}.facts-label-note{font-size:.9375rem}.facts-footer .footer-top>div{gap:12px 22px}}
+@media print{.facts-page{background:#fff;color:#000;font-family:Arial,sans-serif;font-size:10pt;line-height:1.4}.facts-nav,.facts-guide,.facts-details,.facts-footer,.skip-link{display:none!important}.facts-main{width:auto;margin:0;overflow:visible}.facts-intro{padding:0 0 12pt;max-width:none}.facts-intro .eyebrow{color:#333}.facts-intro h1{font-size:30pt;margin:8pt 0}.facts-intro h1 br{display:none}.facts-intro h1 em{color:#000}.facts-lead{font-size:14pt}.facts-intro-copy{font-size:10pt;color:#222;max-width:none}.facts-updated{font-size:9pt;color:#333;margin-top:8pt}.facts-specialties{padding:10pt 0;margin-bottom:14pt;background:none;border-color:#333;break-inside:avoid}.facts-specialties strong{font-size:12pt}.facts-specialties p{color:#222;font-size:10pt}.facts-specialties ul{max-width:none;margin-top:6pt;display:flex}.facts-specialties li{border:0;background:none;color:#222;font-size:9pt;padding:0 12pt 0 0}.facts-layout{display:block}.facts-label{box-shadow:none;border:1pt solid #111;padding:12pt}.facts-label-heading{border-bottom-width:6pt;break-inside:avoid}.facts-label-heading h2{font-size:26pt}.facts-label-kicker{font-size:9pt}.facts-label-heading>p:last-child{font-size:10pt}.facts-table{font-size:10pt}.facts-table caption{font-size:11pt;border-bottom-width:2pt;break-after:avoid}.facts-table+.facts-table{border-top-width:5pt}.facts-table th{width:29%;padding-right:14pt;font-size:10pt}.facts-table td{font-size:10pt}.facts-table tr{break-inside:avoid}.facts-table th,.facts-table td{padding-block:9pt}.facts-label a{color:#000}.facts-label-note{font-size:9pt;border-top-width:5pt}.facts-label a:after{content:none}}
