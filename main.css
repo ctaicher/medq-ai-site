@@ -74,3 +74,21 @@
 @media(max-width:1150px){.recognition{gap:24px;padding-inline:28px}.recognition .award{gap:16px;flex:1}.recognition .award+.award{padding-left:24px}.award-logo-frame{flex-basis:112px;width:112px;height:112px}}
 @media(max-width:800px){.recognition{gap:20px;padding:20px 22px}.recognition .award{gap:14px}.recognition .award+.award{padding-left:20px}.award-logo-frame{flex-basis:100px;width:100px;height:100px}.recognition .award strong{font-size:.875rem}.recognition .award small{font-size:.875rem}}
 @media(max-width:620px){.recognition{flex-direction:column;align-items:stretch;gap:18px;padding:22px 20px}.recognition .award{gap:18px}.recognition .award+.award{padding-left:0;border-left:0;border-top:1px solid var(--line);padding-top:18px}.recognition .award small{max-width:none}.award-logo-frame{flex-basis:104px;width:104px;height:104px}}
+
+/* A forthcoming PA track beside the homepage introduction. */
+.hero-side{position:relative;z-index:1;min-width:0;display:flex;flex-direction:column;gap:18px}
+.hero-side .hero-scene{aspect-ratio:1.18}
+.hero-caq-card{position:relative;overflow:hidden;padding:22px 25px;border:1px solid #76e0ef42;border-radius:18px;background:radial-gradient(ellipse at top right,#55439433,transparent 65%),linear-gradient(135deg,#102531,#0b1223);box-shadow:0 18px 50px -30px #000b}
+.hero-caq-card:before{content:'';position:absolute;left:0;top:24px;bottom:24px;width:3px;background:linear-gradient(var(--cyan),var(--purple));border-radius:0 3px 3px 0}
+.caq-preview-topline{display:flex;align-items:center;gap:12px;flex-wrap:wrap;margin-bottom:15px}
+.caq-preview-badge{display:inline-block;padding:4px 9px;border:1px solid #76e0ef66;border-radius:5px;background:#76e0ef12;color:#b1f2fa;font:10px/1.4 var(--mono);letter-spacing:.1em;text-transform:uppercase}
+.caq-preview-label{color:#adbad0;font:10px/1.5 var(--mono);letter-spacing:.08em;text-transform:uppercase}
+.hero-caq-card h2{font-size:clamp(21px,2.1vw,28px);line-height:1.16;letter-spacing:-.04em;max-width:460px}
+.hero-caq-card h2 em{white-space:nowrap}
+.hero-caq-card>p{font-size:14px;line-height:1.6;color:#b1c1d3;margin-top:12px;max-width:490px}
+.caq-preview-footer{display:flex;align-items:center;gap:10px;margin-top:17px;color:#b0bdd0;font-size:11px;line-height:1.5}
+.caq-preview-footer strong{font-weight:500;color:#d4e8f1}
+.caq-preview-mark{display:grid;place-items:center;width:32px;height:32px;flex:0 0 32px;border:1px solid #76e0ef33;border-radius:9px;background:#76e0ef0a;color:var(--cyan);font:12px var(--mono)}
+@media(max-width:1150px) and (min-width:801px){.hero-caq-card{padding:20px}.hero-caq-card>p{font-size:13px}.caq-preview-topline{gap:8px}.caq-preview-label{font-size:9px}}
+@media(max-width:800px){.hero-side{width:100%;max-width:630px;margin:25px auto 0;gap:20px}.hero-side .hero-scene{margin-top:0;aspect-ratio:1}.hero-caq-card h2{font-size:27px}}
+@media(max-width:560px){.hero-caq-card{padding:21px;border-radius:15px}.hero-caq-card h2{font-size:25px}.hero-caq-card>p{font-size:14px}.caq-preview-label{font-size:9px}}
