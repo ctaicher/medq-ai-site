@@ -1,0 +1,26 @@
+{
+  "record_type": "university_entrepreneurship_recognition",
+  "project_name_as_listed": "MedQ AI",
+  "team_member_as_listed": "Christopher Lee Taicher, MD",
+  "award_name": "Gebhardt Sandbox Fund Prize",
+  "award_amount": {
+    "value": 1000,
+    "currency": "USD"
+  },
+  "event": {
+    "name": "2026 McGinnis Venture Competition & Social Enterprise Prize Final Round Celebration",
+    "date": "2026-03-17"
+  },
+  "source": {
+    "publisher": "Carnegie Mellon University, Swartz Center for Entrepreneurship",
+    "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/resources-funding-and-talent/mcginnis-venture-competition/2026-final-round-info.html",
+    "sections": [
+      "2026 Winning Teams: Gebhardt Sandbox Fund: MedQ AI",
+      "2026 Final Round Teams: MedQ AI"
+    ],
+    "accessed": "2026-12-14"
+  },
+  "prepared_by": "MedQ-AI",
+  "record_page": "https://medq-ai.com/news/2026-mcginnis/#recognition-record",
+  "scope": "A site-prepared summary of the university's recognition record; not a university-issued export or evidence of educational or clinical effectiveness."
+}
