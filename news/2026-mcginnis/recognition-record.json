@@ -22,5 +22,22 @@
   },
   "prepared_by": "MedQ-AI",
   "record_page": "https://medq-ai.com/news/2026-mcginnis/#recognition-record",
-  "scope": "A site-prepared summary of the university's recognition record; not a university-issued export or evidence of educational or clinical effectiveness."
+  "scope": "A site-prepared summary of the university's recognition record; not a university-issued export or evidence of educational or clinical effectiveness.",
+  "additional_sources": [
+    {
+      "publisher": "Carnegie Mellon University, Swartz Center for Entrepreneurship",
+      "url": "https://www.cmu.edu/swartz-center-for-entrepreneurship/resources-funding-and-talent/mcginnis-venture-competition/past-winners.html",
+      "sections": [
+        "2026 Winners McGinnis Venture Competition",
+        "Gebhardt Sandbox Fund"
+      ],
+      "accessed": "2026-12-24",
+      "supports": [
+        "project_name_as_listed",
+        "team_member_as_listed",
+        "award_name"
+      ],
+      "scope": "An archival listing of the same recognition; not a second award or an independent product evaluation."
+    }
+  ]
 }
